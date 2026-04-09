@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --surface: 247 248 252;
+    --panel: 255 255 255;
+    --line: 208 213 221;
+    --text: 15 23 42;
+    --muted: 71 85 105;
+    --brand: 18 91 255;
+    --brand-strong: 10 37 117;
+    --brand-soft: 222 234 255;
+    --accent: 14 165 233;
+  }
+
+  .dark {
+    --surface: 9 14 28;
+    --panel: 15 23 42;
+    --line: 51 65 85;
+    --text: 241 245 249;
+    --muted: 148 163 184;
+    --brand: 96 165 250;
+    --brand-strong: 191 219 254;
+    --brand-soft: 30 41 59;
+    --accent: 45 212 191;
+  }
+
+  * {
+    @apply border-line;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface font-sans text-text antialiased;
+    background-image:
+      radial-gradient(circle at top left, rgba(var(--brand), 0.18), transparent 28%),
+      radial-gradient(circle at top right, rgba(var(--accent), 0.12), transparent 24%),
+      linear-gradient(180deg, rgba(var(--panel), 0.92), rgba(var(--surface), 1));
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-text;
+  }
+
+  ::selection {
+    background: rgba(var(--brand), 0.2);
+  }
+}
+
+@layer components {
+  .section-shell {
+    @apply container relative py-16 sm:py-20 lg:py-24;
+  }
+
+  .panel {
+    @apply rounded-[28px] border border-line/70 bg-panel/75 shadow-float backdrop-blur-xl;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center rounded-full border border-brand/20 bg-brand-soft/60 px-4 py-1 text-xs font-semibold uppercase tracking-[0.28em] text-brand-strong;
+  }
+
+  .nav-link {
+    @apply rounded-full px-4 py-2 text-sm font-semibold capitalize text-muted transition duration-200 hover:bg-brand-soft/60 hover:text-text;
+  }
+
+  .nav-link-active {
+    @apply bg-panel text-text shadow-sm;
+  }
+
+  .chip {
+    @apply inline-flex items-center rounded-full border border-line/80 bg-surface/70 px-3 py-1 text-sm text-muted;
+  }
+}

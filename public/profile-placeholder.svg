@@ -1,0 +1,9 @@
+<svg width="900" height="1080" viewBox="0 0 900 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1080" fill="#0F172A"/>
+  <circle cx="681" cy="216" r="149" fill="#2563EB" fill-opacity="0.24"/>
+  <circle cx="248" cy="861" r="221" fill="#22D3EE" fill-opacity="0.14"/>
+  <rect x="129" y="144" width="642" height="792" rx="48" fill="#14213D" stroke="#334155" stroke-width="2"/>
+  <circle cx="450" cy="390" r="128" fill="#CBD5E1" fill-opacity="0.88"/>
+  <path d="M270 760C270 660.589 350.589 580 450 580C549.411 580 630 660.589 630 760V792H270V760Z" fill="#CBD5E1" fill-opacity="0.88"/>
+  <text x="450" y="872" text-anchor="middle" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="34">Replace with your own portrait or brand image</text>
+</svg>
